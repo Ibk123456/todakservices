@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TODAK Services LLC</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="script.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="logo">
+      <img src="C:/Users/PROGRESSIVE/Desktop/TODAKLOGO.jpg" alt="Todak Logo">
+    </div>
+    <h1 class="company-name">TODAK SERVICES (LLC)</h1>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <h2>Quality Event Management Services</h2>
+    <p>Creating unforgettable experiences for every occasion</p>
+
+    <!-- SLIDER -->
+    <div class="slider">
+      <div class="slides">
+        <img src="C:/Users/PROGRESSIVE/Desktop/WEDDING2.jpeg" class="slide" alt="Slide 1">
+        <img src="C:/Users/PROGRESSIVE/Desktop/WEDDING3.jpeg" class="slide" alt="Slide 2">
+        <img src="C:/Users/PROGRESSIVE/Desktop/WEDDING1.jpeg" class="slide" alt="Slide 3">
+      </div>
+
+
+    <a href="#contact" class="cta">Book Now - Save 10% on First Booking</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about">
+    <h2>About Us</h2>
+    <p>
+      At TODAK Services LLC, we specialize in delivering top-notch event management services tailored to your unique needs.
+      Our certified event planner ensures every detail is handled with precision and creativity.
+    </p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>Event Planning & Management</li>
+      <li>Vendors Coordination</li>
+      <li>Servers Coordination</li>
+      <li>Rentals of Catering Supplies</li>
+      <li>Event Setup</li>
+      <li>Transportation of Food</li>
+      <li>Party Souvenirs Supply & More!</li>
+    </ul>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <h2>Book Us</h2>
+    <form id="bookingForm">
+        <form action="https://formspree.io/f/xkgzyedj" method="POST"></form>
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <input type="tel" placeholder="Phone Number" required>
+      <textarea placeholder="Event Details" required></textarea>
+      <button type="submit">Submit Booking Request</button>
+    </form>
+    <p>Or call us directly: <a href="tel:7188078719">718-807-8719</a></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-white text-center py-4">
+    <div class="container">
+      <p>© 2025 Todak Services | All rights reserved | Created by BRIGHTHILL TECHNOLOGIES</p>
+      <div class="social-icons">
+        <a href="https://facebook.com/YourPage" target="_blank"><i class="fab fa-facebook fa-lg"></i></a>
+        <a href="https://instagram.com/YourPage" target="_blank"><i class="fab fa-instagram fa-lg"></i></a>
+        <a href="https://tiktok.com/YourPage" target="_blank"><i class="fab fa-tiktok fa-lg"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+  </div>
+
+</body>
+</html>
